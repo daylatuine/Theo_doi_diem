@@ -1,0 +1,6 @@
+{
+  "name": "Sổ Tay Theo Dõi Học Tập",
+  "description": "Ứng dụng quản lý học tập cá nhân: thiết lập hồ sơ sinh viên, tính điểm môn học theo trọng số linh hoạt (thang 10 & GPA 4.0), lộ trình 16 tuần và sao lưu JSON.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
